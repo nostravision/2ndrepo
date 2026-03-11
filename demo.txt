@@ -1,0 +1,9 @@
+first created directory named it 2nd repo
+made a txt file demo.txt
+switched to vs code using code .
+made the file a git reposiory using git init
+tracked it using git add .
+checked the git status
+created a github repository
+linked itn
+
